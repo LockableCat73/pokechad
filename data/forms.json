@@ -1,6 +1,6 @@
 {
   "source": "https://pokeapi.co",
-  "updatedAt": "2026-11-16T20:29:41Z",
+  "updatedAt": "2026-12-01T06:38:09Z",
   "counts": {
     "upgrade": 147,
     "variant": 125,
@@ -200,7 +200,7 @@
     {"species": 713, "key": "hisui", "pid": 10243, "name": "avalugg-hisui", "mega": false, "label": "Hisuian", "kind": "variant", "sprite": true, "shiny": true},
     {"species": 718, "key": "complete", "pid": 10120, "name": "zygarde-complete", "mega": false, "label": "Complete", "kind": "milestone", "sprite": true, "shiny": true},
     {"species": 718, "key": "10", "pid": 10181, "name": "zygarde-10", "mega": false, "label": "10%", "kind": "milestone", "sprite": true, "shiny": true},
-    {"species": 718, "key": "mega", "pid": 10301, "name": "zygarde-mega", "mega": true, "label": "Mega", "kind": "upgrade", "requires": {"form": "complete"}, "sprite": false, "shiny": false},
+    {"species": 718, "key": "mega", "pid": 10301, "name": "zygarde-mega", "mega": true, "label": "Mega", "kind": "upgrade", "requires": {"form": "complete"}, "sprite": true, "shiny": true},
     {"species": 719, "key": "mega", "pid": 10075, "name": "diancie-mega", "mega": true, "label": "Mega", "kind": "upgrade", "sprite": true, "shiny": true},
     {"species": 720, "key": "unbound", "pid": 10086, "name": "hoopa-unbound", "mega": false, "label": "Unbound", "kind": "upgrade", "sprite": true, "shiny": true},
     {"species": 724, "key": "hisui", "pid": 10244, "name": "decidueye-hisui", "mega": false, "label": "Hisuian", "kind": "variant", "sprite": true, "shiny": true},
